@@ -10,9 +10,10 @@ and Algorithms in three programming languages:
 ## Data Structures
 
 1. Linked List
-   - Singly Linked List
-   - Doubly Linked List
-   - Circular Linked List
+   - Singly Linear Linked List
+   - Doubly Linear Linked List
+   - Singly Circular Linked List
+   - Doubly Circular Linked List
 
 2. Stack
 
